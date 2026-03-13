@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>LahTranslator</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+margin-top:120px;
+background:#f4f4f4;
+}
+
+textarea{
+width:350px;
+height:80px;
+font-size:16px;
+padding:10px;
+}
+
+button{
+margin-top:15px;
+padding:10px 30px;
+font-size:16px;
+background:#ffcc00;
+border:none;
+border-radius:6px;
+}
+
+#result{
+margin-top:30px;
+font-size:22px;
+color:#333;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>LahTranslator</h1>
+
+<p>Chinese → Singlish Translator</p>
+
+<textarea id="input"></textarea>
+
+<br>
+
+<button onclick="translateText()">Translate</button>
+
+<div id="result"></div>
+
+<script>
+
+function translateText(){
+
+let text=document.getElementById("input").value;
+
+let dict={
+
+"你在干嘛":"What you doing ah?",
+"真的假的":"Serious or not?",
+"不要这样":"Don't like that lah",
+"可以":"Can lah",
+"不可以":"Cannot lah",
+"你个头":"Your head ah",
+"你吃了吗":"You eat already or not?",
+"我很累":"Today very tired lah"
+
+}
+
+document.getElementById("result").innerText=dict[text] || "AI still learning Singlish lah"
+
+}
+
+</script>
+
+</body>
+</html>
